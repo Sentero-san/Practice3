@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "6zHL4Eg/ZJUs4VqfQenAshOo87Q9givcbmiGsXty33gcVt+pT69s3qIsNReSsWdmGQupAX6K89Dd3aXwoAd4MA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\p.bilyalova.9isip221\\source\\repos\\UP3\\UP3\\UP3.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\p.bilyalova.9isip221\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.25\\microsoft.netcore.app.host.win-x64.3.1.25.nupkg.sha512"
+  ],
+  "logs": []
+}
