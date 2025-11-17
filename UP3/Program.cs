@@ -8,6 +8,7 @@ namespace UP3
         {
             Console.WriteLine("Hello World!");
             Console.WriteLine("Привет, Мир!");
+            Console.WriteLine("Здравствуй, Мир!");
         }
     }
 }
